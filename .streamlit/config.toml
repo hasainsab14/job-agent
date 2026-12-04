@@ -1,0 +1,62 @@
+# Indigo brand on a clean shadcn-style base; light/dark toggle stays available.
+[theme]
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "10px"
+buttonRadius = "8px"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+headingFontSizes = ["34px", "24px", "20px", "17px", "15px", "14px"]
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+metricValueFontSize = "30px"
+metricValueFontWeight = 700
+paddingTop = "2.5rem"
+
+[theme.light]
+primaryColor = "#4F46E5"
+linkColor = "#4F46E5"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F6F7FB"
+textColor = "#0F172A"
+borderColor = "#E5E7EB"
+grayColor = "#64748B"
+blueColor = "#3B82F6"
+greenColor = "#16A34A"
+redColor = "#DC2626"
+yellowColor = "#CA8A04"
+orangeColor = "#EA580C"
+violetColor = "#7C3AED"
+chartCategoricalColors = ["#4F46E5", "#0EA5E9", "#16A34A", "#F59E0B", "#EC4899", "#64748B"]
+dataframeBorderColor = "#E5E7EB"
+dataframeHeaderBackgroundColor = "#F6F7FB"
+
+[theme.dark]
+primaryColor = "#818CF8"
+linkColor = "#A5B4FC"
+backgroundColor = "#0B0F19"
+secondaryBackgroundColor = "#141A2A"
+textColor = "#F1F5F9"
+borderColor = "#1E293B"
+grayColor = "#94A3B8"
+blueColor = "#60A5FA"
+greenColor = "#4ADE80"
+redColor = "#F87171"
+yellowColor = "#FACC15"
+orangeColor = "#FB923C"
+violetColor = "#A78BFA"
+chartCategoricalColors = ["#818CF8", "#38BDF8", "#4ADE80", "#FBBF24", "#F472B6", "#94A3B8"]
+dataframeBorderColor = "#1E293B"
+dataframeHeaderBackgroundColor = "#141A2A"
+
+[theme.light.sidebar]
+backgroundColor = "#F6F7FB"
+secondaryBackgroundColor = "#EEF0F7"
+textColor = "#0F172A"
+borderColor = "#E5E7EB"
+
+[theme.dark.sidebar]
+backgroundColor = "#070A12"
+secondaryBackgroundColor = "#141A2A"
+textColor = "#F1F5F9"
+borderColor = "#1E293B"

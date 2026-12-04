@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+data/*
+!data/.gitkeep
+*.sqlite
+
+# Streamlit agent skills (symlinks into .venv)
+.agents/skills/developing-with-streamlit
+.claude/skills/developing-with-streamlit
+
+# Personal project notes (names employers, account)
+docs/overview.html

@@ -1,0 +1,37 @@
+# Copy to data/preferences.yaml (`job-agent init` does this) and edit.
+resume_path: data/resume.pdf
+
+search:
+  titles: ["Backend Engineer"]   # leave [] to use titles from your resume
+  locations: ["Your City, Country", "Remote"]
+  sites: [linkedin, indeed, glassdoor, google, naukri]
+  country_indeed: India
+  hours_old: 24
+  results_per_site: 25
+  remote_only: false
+
+filters:
+  min_years: 3            # your experience band; jobs asking outside it are dropped
+  max_years: 10
+  exclude_companies: []
+  exclude_keywords: ["unpaid", "internship"]
+  title_must_include_any: []   # e.g. ["python", "backend"]; [] = no title filter
+
+match:
+  threshold: 75               # LLM score (0-100) needed to draft an application
+  prefilter_top_k: 40         # jobs sent to the LLM after the free local pre-filter
+  description_max_chars: 4000
+  max_llm_calls_per_run: 120  # hard budget per run
+
+apply:
+  daily_cap_per_site: 20
+  min_delay_s: 3
+  max_delay_s: 9
+  max_react_steps: 15
+  submit_wait_minutes: 15     # how long the browser waits for you to click Submit
+  question_wait_seconds: 300  # how long to wait for you to answer a new question in the dashboard
+
+models:
+  score: groq/openai/gpt-oss-20b
+  write: groq/openai/gpt-oss-120b
+  fallback: ollama/llama3.2
